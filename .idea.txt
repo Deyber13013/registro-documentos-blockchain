@@ -1,0 +1,7 @@
+Sistema de registro de documentos usando blockchain.
+
+Objetivo:
+Permitir registrar documentos digitales de forma segura, generando un hash único y almacenándolo en blockchain para demostrar autenticidad, integridad y fecha de registro.
+
+Ejemplo de uso:
+Registrar certificados, contratos, actas o documentos institucionales.
