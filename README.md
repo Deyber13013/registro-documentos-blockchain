@@ -1,4 +1,4 @@
-# 📜 Sistema de Documentos - Blockchain
+# 📜 Sistema de Registro de Documentos - Blockchain
 
 ![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
 ![Solidity](https://img.shields.io/badge/Solidity-0.8.24-363636?logo=solidity)
