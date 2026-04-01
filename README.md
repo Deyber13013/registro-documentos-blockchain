@@ -10,7 +10,7 @@ Sistema descentralizado (dApp) diseñado para garantizar la integridad, autentic
 
 ---
 
-## 1. Descripción del Sistema y Arquitectura Híbrida
+## 1. Descripción del Sistema y Arquitectura
 
 El sistema resuelve el problema de la alteración de documentos digitales mediante la creación de una "huella digital" única basada estricta y matemáticamente en el contenido del archivo.
 
