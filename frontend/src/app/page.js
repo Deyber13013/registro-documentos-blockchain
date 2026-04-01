@@ -12,7 +12,7 @@ export default function Home() {
   const [isLoading, setIsLoading] = useState(false);
 
   // Sube el archivo real a Pinata (IPFS)
-  const uploadToIPFS = async (fileToUpload) => {
+const uploadToIPFS = async (fileToUpload) => {
     try {
       setStatus("Subiendo archivo físico a la red IPFS...");
       const formData = new FormData();
@@ -36,8 +36,8 @@ export default function Home() {
       const res = await fetch("https://api.pinata.cloud/pinning/pinFileToIPFS", {
         method: 'POST',
         headers: {
-          'Authorization': `Bearer ${PINATA_JWT}`
-          // No establecer Content-Type, fetch lo hace automáticamente con FormData
+          // CORRECCIÓN: Se usa process.env.NEXT_PUBLIC_PINATA_JWT
+          'Authorization': `Bearer ${process.env.NEXT_PUBLIC_PINATA_JWT}`
         },
         body: formData
       });
