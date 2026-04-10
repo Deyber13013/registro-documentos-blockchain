@@ -204,11 +204,11 @@ const uploadToIPFS = async (fileToUpload) => {
 
           {searchResult && (
             <div className="mt-6 p-6 border-l-4 border-green-500 bg-green-50 rounded-xl shadow-inner text-sm space-y-2 text-slate-700">
-              <p><strong>✅ Estado:</strong> Documento Original y Verificado</p>
-              <p><strong>📅 Sello de Tiempo (Blockchain):</strong> {searchResult.date}</p>
-              <p className="break-all"><strong>👤 Dirección Emisora (Owner):</strong> {searchResult.owner}</p>
-              <p className="break-all"><strong>🔗 Puntero IPFS (CID):</strong> {searchResult.cid}</p>
-              <p><strong>📝 Etiqueta:</strong> {searchResult.metadata}</p>
+              <p><strong> Estado:</strong> Documento Original y Verificado</p>
+              <p><strong> Sello de Tiempo (Blockchain):</strong> {searchResult.date}</p>
+              <p className="break-all"><strong> Dirección Emisora (Owner):</strong> {searchResult.owner}</p>
+              <p className="break-all"><strong> Puntero IPFS (CID):</strong> {searchResult.cid}</p>
+              <p><strong> Etiqueta:</strong> {searchResult.metadata}</p>
               <a 
                 href={`https://ipfs.io/ipfs/${searchResult.cid}`} 
                 target="_blank" 

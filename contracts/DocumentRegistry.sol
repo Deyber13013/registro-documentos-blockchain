@@ -10,7 +10,7 @@ contract DocumentRegistry {
         uint256 timestamp;
     }
 
-    // CAMBIO: De private a public para que el frontend pueda consultar fácilmente
+    // CAMBIO: De private a public para que el frontend pueda consultar fácilmente los datos del doc 
     mapping(string => Document) public documents;
 
     event DocumentRegistered(string indexed hash, string cid, address indexed owner, uint256 timestamp);
